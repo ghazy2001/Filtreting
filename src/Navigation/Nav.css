@@ -1,0 +1,57 @@
+nav {
+  display: flex;
+  border-bottom: 2px solid #f3f3f3;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  z-index: 999;
+  margin-left: 20px;
+}
+
+.menu-icon {
+  display: none;
+  cursor: pointer;
+  margin-right: 15px;
+}
+input {
+  padding: 12px 20px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  width: 14rem;
+  margin-right: 20px;
+  position: relative;
+  background: #f7f6f6;
+}
+.nav-icons {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin-left: 2rem;
+  color: #323232;
+}
+
+@media only screen and (max-width: 600px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping */
+    justify-content: center; /* Center items */
+    padding: 10px; /* Reduce padding */
+    z-index: 999;
+    margin-left: 0;
+  }
+  .nav-container input {
+    width: 100%; /* Full width search */
+    margin: 0 0 10px 0; /* consistent margin */
+  }
+  .profile-container {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+  }
+  .nav-icons {
+    margin-left: 0; /* Reset margin for spaced-out icons */
+  }
+  .menu-icon {
+    display: block;
+  }
+}
